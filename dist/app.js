@@ -289,28 +289,3 @@ const REVIEWS_DATA = [{"name": "Abhishek Verma", "url": "https://www.google.com/
 
   startAutoSlide();
 })();
-
-(function initContactModal() {
-  const triggers = document.querySelectorAll('[data-contact-modal-trigger]');
-  const dialog = document.querySelector('#contact-numbers-dialog');
-  if (!triggers.length || !dialog) return;
-
-  const closeBtn = dialog.querySelector('.contact-dialog-close');
-
-  triggers.forEach((trigger) => {
-    trigger.addEventListener('click', (event) => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      if (typeof dialog.showModal === 'function') {
-        dialog.showModal();
-      } else {
-        window.location.href = trigger.href;
-      }
-    });
-  });
-
-  closeBtn?.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', (event) => {
-    if (event.target === dialog) dialog.close();
-  });
-})();
