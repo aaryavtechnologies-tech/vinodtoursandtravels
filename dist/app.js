@@ -291,20 +291,22 @@ const REVIEWS_DATA = [{"name": "Abhishek Verma", "url": "https://www.google.com/
 })();
 
 (function initContactModal() {
-  const trigger = document.querySelector('[data-contact-modal-trigger]');
+  const triggers = document.querySelectorAll('[data-contact-modal-trigger]');
   const dialog = document.querySelector('#contact-numbers-dialog');
-  if (!trigger || !dialog) return;
+  if (!triggers.length || !dialog) return;
 
   const closeBtn = dialog.querySelector('.contact-dialog-close');
 
-  trigger.addEventListener('click', (event) => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    if (typeof dialog.showModal === 'function') {
-      dialog.showModal();
-    } else {
-      window.location.href = trigger.href;
-    }
+  triggers.forEach((trigger) => {
+    trigger.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (typeof dialog.showModal === 'function') {
+        dialog.showModal();
+      } else {
+        window.location.href = trigger.href;
+      }
+    });
   });
 
   closeBtn?.addEventListener('click', () => dialog.close());
