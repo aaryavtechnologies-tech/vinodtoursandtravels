@@ -446,3 +446,157 @@ img { max-width: 100%; }
   }
 }
 
+/* Homepage top bar Contact link & contact numbers modal */
+.topline-contact-link {
+  font-weight: 600;
+}
+.topline-contact-link:hover,
+.topline-contact-link:focus-visible {
+  color: var(--mint) !important;
+}
+@media (max-width: 575px) {
+  .topline.topline-home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px 18px;
+    min-height: 40px;
+    padding: 6px 10px;
+  }
+  .topline.topline-home > a:nth-child(n+2) {
+    display: inline-flex;
+    align-items: center;
+  }
+  .topline.topline-home a {
+    font-size: 12px;
+  }
+}
+.contact-dialog {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  max-width: min(92vw, 440px);
+  width: 100%;
+  margin: auto;
+  overflow: visible;
+}
+.contact-dialog::backdrop {
+  background: #00152cc9;
+}
+.contact-dialog-card {
+  background: #ffffff;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 18px 48px rgba(0, 34, 72, 0.28);
+  border-top: 4px solid var(--mint);
+}
+.contact-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.contact-dialog-header h2 {
+  margin: 0;
+  font-size: 22px;
+  color: var(--navy);
+  font-weight: 700;
+}
+.contact-dialog-close {
+  background: #f0f6f4;
+  color: var(--navy);
+  border: 1px solid #d5e4e0;
+  border-radius: 6px;
+  width: 34px;
+  height: 34px;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-dialog-close:hover {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+.contact-dialog-subtitle {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #557082;
+}
+.contact-dialog-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.contact-dialog-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid #dce8e5;
+  border-radius: 8px;
+  background: #f5faf8;
+  color: var(--navy) !important;
+  font-size: 15px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+.contact-dialog-item:hover {
+  border-color: var(--mint);
+  background: #eaf7f2;
+}
+.contact-dialog-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--mint);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.contact-dialog-label {
+  font-weight: 600;
+  margin-right: 6px;
+}
+.contact-dialog-actions .button {
+  width: 100%;
+}
+
+/* About Us owner & fleet overview banner */
+.about-owner-showcase {
+  margin: 34px 0 8px;
+}
+.about-banner-frame {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid #dce8e5;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f5faf8;
+  cursor: zoom-in;
+  box-shadow: 0 8px 24px rgba(0, 34, 72, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.about-banner-frame:hover,
+.about-banner-frame:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 34, 72, 0.14);
+}
+.about-banner-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+
